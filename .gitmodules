@@ -1,0 +1,6 @@
+[submodule "3-onchain-p256/lib/forge-std"]
+	path = 3-onchain-p256/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "3-onchain-p256/lib/openzeppelin-contracts"]
+	path = 3-onchain-p256/lib/openzeppelin-contracts
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts

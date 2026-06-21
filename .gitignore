@@ -1,0 +1,10 @@
+# Foundry build artifacts
+3-onchain-p256/out/
+3-onchain-p256/cache/
+3-onchain-p256/broadcast/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
